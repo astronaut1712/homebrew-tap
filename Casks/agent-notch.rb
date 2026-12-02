@@ -1,7 +1,7 @@
 # Written by packaging/homebrew/render.sh in astronaut1712/agent-boards for each release.
 cask "agent-notch" do
-  version "0.6.0"
-  sha256 "17f9beefa71b14928d23e09bd95e317105de87082d96667e6a07a2a25b6a9e7b"
+  version "0.7.0"
+  sha256 "1b71b5f951aa891f0b174e88fe4641c6ff24356be6acf60e5ee3d2448257c75f"
 
   url "https://github.com/astronaut1712/agent-boards/releases/download/v#{version}/AgentNotch-macos.zip"
   name "Agent Notch"

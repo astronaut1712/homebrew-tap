@@ -3,11 +3,11 @@ cask "agent-boards" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "apple-darwin", linux: "unknown-linux-musl"
 
-  version "0.10.0"
-  sha256 arm:          "9b17d14d54eb86347eed72f9c603765ce7a661ac15d83998b978d998b8a143af",
-         intel:        "4586d077882653471a37c2c78ce384279212f31ba46602b410a9022a1c77ac8d",
-         arm64_linux:  "886c69bb9d6adaa8c006312bfec292637e314cfd1e1f544b9a1884bcb322fd95",
-         x86_64_linux: "dc9717aec228804c8e88de7f1729db8cd7f2309eef1084f38dd6f54574e278d1"
+  version "0.11.0"
+  sha256 arm:          "29e81519b50d057318d85603cf65b186b28bc7f92e33e3b39b2518ecfd9b796b",
+         intel:        "a9fd1d3deeb679c13b3ced350c668e9b790a8bb7ff68d673817fc73e96ea2dfa",
+         arm64_linux:  "25b64c30758cffb4d6b1122dd9911f7cc7ac40f76fbfc2bb44701cc66bfcf76e",
+         x86_64_linux: "678e97a49bdf78981ead9dc7127995c5d95f02345cc7aaf928c422cb61f3510b"
 
   url "https://github.com/astronaut1712/agent-boards/releases/download/v#{version}/agent-boards-#{arch}-#{os}.tar.gz"
   name "agent-boards"
